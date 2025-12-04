@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>I'm Sorry — For Ilma</title>
+  <style>
+    :root{--bg:#071224;--card:#0b1220;--accent:#ff6b6b;--muted:#94a3b8}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;background:linear-gradient(180deg,#071224 0%, #081827 60%);font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;color:#e6eef8;display:flex;align-items:center;justify-content:center;padding:28px}
+    .watermark{position:fixed;left:50%;top:30%;transform:translate(-50%,-30%);font-weight:800;font-size:160px;pointer-events:none;opacity:0.035;color:#ffd6d6;letter-spacing:6px;z-index:0;user-select:none}
+    .card{position:relative;z-index:2;width:100%;max-width:980px;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));border-radius:18px;box-shadow:0 18px 50px rgba(2,6,23,0.6);padding:28px;overflow:hidden;border:1px solid rgba(255,255,255,0.04)}
+    header{display:flex;gap:16px;align-items:center}
+    .avatar{width:84px;height:84px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#ffd6d6);display:flex;align-items:center;justify-content:center;font-weight:700;color:#072233;font-size:28px;flex:0 0 84px;transform-origin:center}
+    @keyframes namePop {0%{transform:scale(.88) rotate(-6deg);opacity:0}40%{transform:scale(1.06) rotate(2deg);opacity:1}100%{transform:none;opacity:1}}
+    h1{margin:0;font-size:26px}
+    h1 .ilma{display:inline-block;animation:namePop 900ms cubic-bezier(.2,.9,.3,1)}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    .columns{display:grid;grid-template-columns:1fr 360px;gap:20px;margin-top:20px}
+    .content{line-height:1.7}
+    .content p{margin:12px 0;background:linear-gradient(90deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));padding:14px;border-radius:12px}
+    .controls{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+    button{background:var(--accent);border:none;padding:10px 14px;border-radius:10px;color:#06202a;font-weight:600;cursor:pointer;box-shadow:0 6px 18px rgba(255,107,107,0.12)}
+    .secondary{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);box-shadow:none}
+    .panel{background:rgba(255,255,255,0.02);padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+    input[type="text"],textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+    footer{margin-top:18px;color:var(--muted);font-size:13px}
+    @media (max-width:920px){.columns{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="watermark">Ilma</div>
+
+  <div class="card" role="main">
+    <header>
+      <div class="avatar">❤</div>
+      <div style="flex:1">
+        <h1><span class="ilma">Ilma</span>, I'm truly sorry.</h1>
+        <p class="lead">This short page is just for you — from the heart.</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px;align-items:flex-end">
+        <!-- Removed popup button -->
+        <button id="confettiBtn" class="secondary">Send Confetti</button>
+      </div>
+    </header>
+
+    <div class="columns">
+      <div>
+        <div class="for-ilma" style="margin:16px 0;padding:14px;border-radius:12px;background:linear-gradient(90deg, rgba(255,107,107,0.04), rgba(255,215,215,0.02));border:1px solid rgba(255,107,107,0.06)">
+          <strong>Ilma, this is for you</strong>
+          <p style="margin:8px 0 0;color:var(--muted)">A private note addressed to you — because you deserve to hear it plainly.</p>
+        </div>
+
+        <div class="content">
+          <p id="p1">Ilma, I know I hurt you, and every time I close my eyes I feel the weight of that. I wish I could take back my words and the carelessness that caused you pain. You deserve to be seen, heard, and respected in every moment — and I failed to give you that. For that, I am truly, deeply sorry.</p>
+          <p id="p2">There is no excuse for what I did, only responsibility. I want you to know I understand the impact of my actions, and I'm committed to learning from this. I will listen more, speak less when it's needed, and think before I act so I don't repeat the same mistakes. Your trust matters more to me than my pride.</p>
+          <p id="p3">You have been my light in so many ways — patient, kind, and full of warmth even when I didn't deserve it. I miss the easy laughter and the quiet moments we shared. Losing that closeness scares me because it reminded me how much I love you and how much I want to protect what we have.</p>
+          <p id="p4">If you allow me the chance, I want to show you through actions, not just words. I will be consistent, honest, and gentle. I will hold myself accountable and welcome the hard conversations so we can heal together. If you tell me what you need right now, I will do my best to give it — and keep working even when it's difficult.</p>
+          <p id="p5">Take all the time you need. I won't pressure you — only promise that when you're ready, I will be here with open arms and a patient heart. Even if forgiveness takes time or looks different than I hope, I'll respect your pace and your boundaries. Your well-being matters above my need to be forgiven.</p>
+          <p id="p6">Thank you for reading this and for every moment you shared with me. No matter what happens, knowing you has changed me for the better and taught me how to be more compassionate. I'm sorry, I love you, and I'm committed to making things right however I can.</p>
+        </div>
+
+        <div class="controls" style="margin-top:18px">
+          <button id="reveal">Reveal One-by-One</button>
+          <button id="reset" class="secondary">Show All / Reset</button>
+          <button id="typewriter" class="secondary">Typewriter Read</button>
+          <button id="download" class="secondary">Download as PNG</button>
+        </div>
+
+        <footer>
+          <span class="small">Made with sincerity.</span>
+        </footer>
+      </div>
+
+      <aside>
+        <div class="panel">
+          <label for="toName">Beloved's name (personalize)</label>
+          <input id="toName" type="text" placeholder="Her name..." value="Ilma">
+
+          <label for="senderName" style="margin-top:10px">Your name (sign message)</label>
+          <input id="senderName" type="text" placeholder="Your name...">
+
+          <label style="margin-top:10px">Customize paragraph</label>
+          <select id="tone">
+            <option value="sincere">Sincere</option>
+            <option value="light">Light & Gentle</option>
+            <option value="funny">Gently Funny</option>
+          </select>
+
+          <label style="margin-top:10px">Add a short line (optional)</label>
+          <textarea id="customLine" rows="3" placeholder="Write a personal line she'll love..."></textarea>
+
+          <div style="display:flex;gap:8px;margin-top:10px">
+            <button id="apply">Apply</button>
+            <button id="send" class="secondary">Send (Simulate)</button>
+          </div>
+
+          <div id="status" class="small" style="margin-top:10px;color:var(--muted)"></div>
+        </div>
+
+        <div class="panel" style="margin-top:12px">
+          <label>Theme</label>
+          <select id="theme">
+            <option value="soft">Soft (default)</option>
+            <option value="day">Daylight</option>
+            <option value="pastel">Pastel</option>
+          </select>
+
+          <label style="margin-top:10px">Reveal speed</label>
+          <select id="speed">
+            <option value="450">Normal</option>
+            <option value="200">Fast</option>
+            <option value="800">Slow</option>
+          </select>
+        </div>
+      </aside>
+    </div>
+
+    <!-- confetti canvas -->
+    <canvas id="confettiCanvas" style="position:fixed;left:0;top:0;pointer-events:none;z-index:9998" class="hidden"></canvas>
+
+    <!-- tiny audio (base64 short chime) -->
+    <audio id="chime" src="data:audio/mp3;base64,//uQZAAAAAAAAAAAAAAAAAAAAAAAWGluZwAAAA8AAAACAAACcQCA" preload="auto"></audio>
+
+  </div>
+
+<script>
+  // Interactivity script (no popup)
+  const paras = Array.from(document.querySelectorAll('.content p'));
+  const revealBtn = document.getElementById('reveal');
+  const resetBtn = document.getElementById('reset');
+  const typeBtn = document.getElementById('typewriter');
+  const applyBtn = document.getElementById('apply');
+  const sendBtn = document.getElementById('send');
+  const toName = document.getElementById('toName');
+  const senderName = document.getElementById('senderName');
+  const customLine = document.getElementById('customLine');
+  const tone = document.getElementById('tone');
+  const status = document.getElementById('status');
+  const confettiBtn = document.getElementById('confettiBtn');
+  const chime = document.getElementById('chime');
+  const speedSelect = document.getElementById('speed');
+  const themeSelect = document.getElementById('theme');
+
+  // personalization apply
+  function escapeHtml(s){ return s.replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  applyBtn.addEventListener('click', ()=>{
+    const name = toName.value.trim()||'Ilma';
+    const sName = senderName.value.trim();
+    paras[0].innerHTML = `Dear <strong>${escapeHtml(name)}</strong>, ` + paras[0].textContent.slice(paras[0].textContent.indexOf(',')+1).trim();
+    if(sName) paras[5].innerHTML = paras[5].textContent + `<br><br>— <strong>${escapeHtml(sName)}</strong>`;
+    if(tone.value==='light') paras[2].textContent = 'You have been my light in so many ways — patient and kind. I miss our easy laughter and silly moments.';
+    if(tone.value==='funny') paras[2].textContent = 'You have been my light — and my personal comedian when I needed one. I miss your laugh and the ridiculous things we did.';
+    if(tone.value==='sincere') paras[2].textContent = 'You have been my light in so many ways — patient, kind, and full of warmth even when I didn\'t deserve it.';
+    if(customLine.value.trim()){ paras[3].innerHTML = paras[3].innerHTML + `<br><em>"${escapeHtml(customLine.value.trim())}"</em>`; }
+    status.textContent = 'Personalization applied — preview below.';
+    const wm = document.querySelector('.watermark'); wm.style.transition='transform 700ms ease, opacity 700ms ease'; wm.style.transform='translate(-50%,-30%) scale(1.02)'; wm.style.opacity='0.055'; setTimeout(()=>{wm.style.transform='translate(-50%,-30%) scale(1)'; wm.style.opacity='0.035';},800);
+    localStorage.setItem('sorry_state', JSON.stringify({toName:toName.value,senderName:senderName.value,customLine:customLine.value,tone:tone.value,theme:themeSelect.value}));
+  });
+
+  // send simulation
+  sendBtn.addEventListener('click', ()=>{ status.textContent='Simulating send...'; chime.play().catch(()=>{}); fireConfetti(); setTimeout(()=>{ status.textContent='Sent (simulated).'; },1200); });
+
+  // reveal animation
+  let index=0;
+  function hideAll(){paras.forEach(p=>{p.style.opacity=0;p.style.transform='translateY(8px)';p.style.transition='all 400ms ease';});}
+  function showNext(){ if(index>=paras.length) return; const p=paras[index++]; p.style.opacity=1; p.style.transform='none'; }
+  revealBtn.addEventListener('click', ()=>{ index=0; hideAll(); const speed = parseInt(speedSelect.value||450,10); setTimeout(()=>{ showNext(); let t=1; const id=setInterval(()=>{ if(t>=paras.length){ clearInterval(id); } else { showNext(); t++; } }, speed); },120); });
+  resetBtn.addEventListener('click', ()=>{ paras.forEach(p=>{p.style.opacity=1;p.style.transform='none'}); index=paras.length; });
+
+  // typewriter overlay
+  typeBtn.addEventListener('click', ()=>{
+    const text = paras.map(p=>p.textContent).join('\n\n');
+    const container = document.createElement('div');
+    container.style.position='fixed';container.style.left='50%';container.style.top='50%';container.style.transform='translate(-50%,-50%)';container.style.background='rgba(2,6,23,0.95)';container.style.padding='20px';container.style.borderRadius='12px';container.style.maxWidth='720px';container.style.zIndex=10000;color:#e6eef8;lineHeight='1.6';document.body.appendChild(container);
+    const el = document.createElement('div'); container.appendChild(el); let i=0; function step(){ if(i>text.length){ setTimeout(()=>document.body.removeChild(container),600); return;} el.textContent = text.slice(0,i); i++; setTimeout(step,6); } step();
+  });
+
+  // confetti (simple)
+  const canvas = document.getElementById('confettiCanvas'); const ctx = canvas.getContext('2d'); let confettiPieces=[]; function resizeCanvas(){ canvas.width=window.innerWidth; canvas.height=window.innerHeight; } window.addEventListener('resize', resizeCanvas); resizeCanvas(); function random(min,max){return Math.random()*(max-min)+min}
+  function fireConfetti(){ canvas.classList.remove('hidden'); confettiPieces=[]; for(let i=0;i<140;i++){ confettiPieces.push({x:random(0,canvas.width), y:random(-canvas.height,0), r:random(3,7), d:random(2,6), tilt:random(-10,10), color: ['#ff6b6b','#ffd6d6','#ffd166','#9ae66e'][Math.floor(Math.random()*4)]}); } requestAnimationFrame(animateConf); }
+  function animateConf(){ ctx.clearRect(0,0,canvas.width,canvas.height); for(let i=0;i<confettiPieces.length;i++){ const p=confettiPieces[i]; p.y+=p.d; p.tilt+=0.1; ctx.save(); ctx.translate(p.x,p.y); ctx.rotate(p.tilt*Math.PI/180); ctx.fillStyle=p.color; ctx.fillRect(-p.r/2,-p.r/2,p.r,p.r*1.6); ctx.restore(); if(p.y>canvas.height+20){ confettiPieces.splice(i,1); i--; } } if(confettiPieces.length>0) requestAnimationFrame(animateConf); else canvas.classList.add('hidden'); }
+  confettiBtn.addEventListener('click', ()=>{ fireConfetti(); });
+
+  // audio button removed; small audio used on send
+
+  // theme switch
+  themeSelect.addEventListener('change', ()=>{ const v=themeSelect.value; if(v==='day'){ document.body.style.background='linear-gradient(180deg,#fef3c7 0%, #fff7ed 60%)'; document.body.style.color='#0b1320'; } else if(v==='pastel'){ document.body.style.background='linear-gradient(180deg,#fff1f2 0%, #f0f9ff 60%)'; document.body.style.color='#071627'; } else { document.body.style.background='linear-gradient(180deg,#071224 0%, #081827 60%)'; document.body.style.color='#e6eef8'; } localStorage.setItem('sorry_state', JSON.stringify({toName:toName.value,senderName:senderName.value,customLine:customLine.value,tone:tone.value,theme:themeSelect.value})); });
+
+  // download as PNG (same approach as before)
+  document.getElementById('download').addEventListener('click', ()=>{
+    const el = document.querySelector('.card'); const clone = el.cloneNode(true); clone.style.width = getComputedStyle(el).width; const svg = `<?xml version='1.0' encoding='UTF-8'?><svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800'><foreignObject width='100%' height='100%'>${new XMLSerializer().serializeToString(clone)}</foreignObject></svg>`; const svgBlob = new Blob([svg],{type:'image/svg+xml;charset=utf-8'}); const url = URL.createObjectURL(svgBlob); const img = new Image(); img.onload = function(){ const canvas2 = document.createElement('canvas'); canvas2.width = img.width; canvas2.height = img.height; const ctx2 = canvas2.getContext('2d'); ctx2.fillStyle = getComputedStyle(document.body).background; ctx2.fillRect(0,0,canvas2.width,canvas2.height); ctx2.drawImage(img,0,0); URL.revokeObjectURL(url); const a = document.createElement('a'); a.href = canvas2.toDataURL('image/png'); a.download = 'sorry_for_Ilma.png'; a.click(); }; img.src = url;
+  });
+
+  // initialize saved state
+  (function(){ try{ const s=JSON.parse(localStorage.getItem('sorry_state')||'{}'); if(s.toName) toName.value=s.toName; if(s.senderName) senderName.value=s.senderName; if(s.customLine) customLine.value=s.customLine; if(s.tone) tone.value=s.tone; if(s.theme) themeSelect.value=s.theme; if(s.theme) themeSelect.dispatchEvent(new Event('change')); }catch(e){} })();
+
+  // ensure paragraphs visible
+  paras.forEach(p=>{p.style.opacity=1});
+</script>
+</body>
+</html>
